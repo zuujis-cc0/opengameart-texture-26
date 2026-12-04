@@ -1,5 +1,14 @@
 {
- "assets": {},
+ "assets": {
+  "huge-texture-resource-pack-part-3": "094d7ff32957b05e43f70590cf0edb88cf65908a",
+  "huge-texture-resource-pack-part-4": "ffaae02f77feb8ab2a5a69795d19a80a60642b5d",
+  "landscape-garden-and-grunge-photos": "30ca897d8d34c231e7e014c08b801f15adce9981",
+  "lavaland": "363b8313a218d5f4c747c91204c37dc37ced9743",
+  "lightning-animation": "1a03665c7ed051ce8194534a47acfc26677563a3",
+  "metal-texture-creation-extension-set": "e3396d723e372aa1fa28bca67da5cafac651660f",
+  "molten-rock-like-thing": "0ede9f8a994251ab5eb50ab65f3ba93ead6215b7",
+  "nebulus": "0e1a1388cdf8b8ad5c4f01a266455e0078397d7e"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
